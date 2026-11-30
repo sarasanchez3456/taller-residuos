@@ -18,8 +18,6 @@ En VS Code, abre el notebook y elige el kernel `.venv`.
 
 Semilla: 9 (ejercicio 09). Si cambias `SEMILLA`, usa **Run All**: se regeneran los datos, las salidas y las cifras.
 
-## Publicar (pendiente)
+## Aplicación publicada
 
-1. Sube esta carpeta a un repositorio de GitHub.
-2. En https://share.streamlit.io crea una app con ese repositorio y el archivo `app.py`.
-3. Comparte el enlace: `<pegar aquí>`
+https://taller-residuos-hwsfdp3qybpmcweoeggddi.streamlit.app/
