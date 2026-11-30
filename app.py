@@ -75,7 +75,8 @@ por_sector["etiqueta"] = por_sector["kilos_recuperados"].map(lambda v: f"{numero
 lider = por_sector.iloc[0]
 materiales_lider = filtrado[filtrado["sector"] == lider["sector"]].groupby("material")["kilos_recuperados"].sum()
 
-c1, c2, c3, c4 = st.columns(4)
+c1, c2 = st.columns(2)  # dos por fila para que las cifras no se corten
+c3, c4 = st.columns(2)
 c1.metric("Kilos recuperados", f"{numero(filtrado['kilos_recuperados'].sum())} kg", border=True)
 c2.metric("Recolecciones", len(filtrado), border=True)
 c3.metric(
